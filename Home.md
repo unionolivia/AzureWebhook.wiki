@@ -1,7 +1,8 @@
 Welcome to the AzureWebhook wiki!
 
+
 Add an Appointment
-Example request:
+Example request as shown below:
 
 curl -X POST \
     "http://stark-chamber-84276.herokuapp.com/api/appointment" \
